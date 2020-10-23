@@ -15,10 +15,11 @@ The project objective has been to deploy a full-capability station to collect we
 
 As a first Arduino development project for this author, the initial configuration was chosen to adopt the simpler, static-configuration options for LoRaWAN, with a view to increasing the flexibility with subsequent releases. Similarly, a low-cost option was chosen for the initial LoRaWAN gateway to TTN - Offering only a single radio channel rather than the standard 8-channel, this gateway was used to prototype and prove the back-end design before investing in a full function gateway.  Note that although multiple instances of similar single-channel starting points are posted across the TTN Forum, these single channel packet forwarders are considered at odds with the community-access objectives of the TTN operation and are not formally supported - and indeed openly discouraged.
 
-While generally following the hardware approach of the original cactus.io design, this sketch integrates the examples of sensor reading provided there, with LoRa-based data transmission to the TTN, using the MCCI LMIC library, and specifically the ttn-abp-dragino-lorashield-au915 example from Thomas Laurenson: https://www.thomaslaurenson.com/blog/2018/07/21/dragino-lorashield-on-AU915-using-arduino-lmic-library.  The key components / configuration choices adopted for the initial development can be summarised as:
+While generally following the hardware approach of the original cactus.io design, this sketch integrates the examples of sensor reading provided there, with LoRa-based data transmission to the TTN, using the MCCI LMIC library, and specifically the ttn-abp-dragino-lorashield-au915 example from Thomas Laurenson: https://www.thomaslaurenson.com/blog/2018/07/21/dragino-lorashield-on-AU915-using-arduino-lmic-library.  
 
-Target device: Dragino LoRa Shield (AU915) with Arduino Mega 2560
-LoRaWAN Target frequency: AU915 sub-band 2 (916.8 to 918.2 uplink)
-LoRaWAN Authentication mode: Activation by Personalisation (ABP)
-TTN Gateway:   Dragino LG-01N packet forwarder
-TTN Application Integrations:   TagoIO and ThingSpeak
+### Target platforms: 
+* Dragino LoRa Shield (AU915) with Arduino Mega 2560
+* LoRaWAN Target frequency: AU915 sub-band 2 (916.8 to 918.2 uplink)
+* LoRaWAN Authentication mode: Activation by Personalisation (ABP)
+* TTN Gateway:   Dragino LG-01N packet forwarder
+* TTN Application Integrations:   TagoIO and ThingSpeak
