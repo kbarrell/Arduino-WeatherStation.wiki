@@ -1,4 +1,4 @@
-# Welcome to the Arduino-WeatherStation wiki!
+# Project Overview
 
 This project expands on a multi-sensor weather station design originally published at http://cactus.io/projects/weather/arduino-weather-station. Rather than the Ethernet-based backhaul of that original design, this current integration adopts LoRaWAN radio technology to web-connect the weather station via The Things Network https://www.thethingsnetwork.org.  Although the extended radio range of LoRaWAN technology was not required for the residential site at which the weather station was to be deployed, LoRa and TTN-hosted web distribution was chosen through personal interest to explore the technologies involved, and as a platform for expanding low power sensor coverage across the site in subsequent projects.
 
