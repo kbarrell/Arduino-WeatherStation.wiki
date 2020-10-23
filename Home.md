@@ -5,7 +5,7 @@ This project expands on a multi-sensor weather station design originally publish
 The project objective has been to deploy a full-capability station to collect weather observations and upload them to a web hosting platform for reporting and analysis. Taking advantage of the back-end integrations available via TTN, the TagoIO cloud IoT platform, https://tago.io has been used to provide the primary reporting dashboard.  In addition, it further enables onward distribution of data to a dedicated weather observation website providing community access to both Bureau of Meteorology and private citizen-supplied observations:  http://bom-wow.metoffice.gov.uk.  The set of observations provided from the weather station are:
 * Air temperature
 * Relative Humidity
-* Air pressure at mean sea level
+* Barometric pressure at mean sea level
 * Rainfall rate
 * Daily accumulated rainfall
 * Wind speed
