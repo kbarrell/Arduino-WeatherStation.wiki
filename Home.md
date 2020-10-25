@@ -8,5 +8,5 @@ The initial implementation has chosen hardware, gateways, device libraries etc b
 * Replace ABP configuration by OTA activation of the station on TTN
 * Introduce a newly-acquired multi-channel TTN gateway - The Things Indoor Gateway, TTIG
 * Update to the latest available MCCI LMIC library version
-* Explore adoption of the MCCI LoRaWAN higher level library
+* Explore adoption of the MCCI LoRaWAN higher level library in place of direct LMIC calls.
 
