@@ -6,7 +6,6 @@ The project objective has been to deploy a full-capability station to collect we
 
 The initial implementation has chosen hardware, gateways, device libraries etc. based on browsing related community online forums.  Many potential improvements remain to be explored.  Items on the *future enhancements* list include:
 * Replace ABP configuration by OTA activation of the station on TTN
-* Introduce a newly-acquired multi-channel TTN gateway - The Things Indoor Gateway, TTIG
 * Update to the latest available MCCI LMIC library version
 * Explore adoption of the MCCI LoRaWAN higher abstraction level library, in place of direct LMIC calls.
 
